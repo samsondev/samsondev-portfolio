@@ -40,16 +40,16 @@ function About({ Notpage }: Props) {
               <div className="about__text2">
                 <AnimationOnScroll animateIn="animate__fadeInLeftBig">
                   <p className="about__para para1">
-                    I love contributing to open-source and I have learnt some
+                    I love contributing to open-source and I have contributed to some open-source projects. I have a strong interest in the
                     basics / fundamentals of Data science and AI. I think AI is
                     Cool.
                   </p>
                 </AnimationOnScroll>
                 <AnimationOnScroll animateIn="animate__fadeInLeftBig">
                   <p className="about__para">
-                    Am open to work currently as Web Developer and Cloud
-                    Developer. Am still learning : Mobile Development but
-                    hireable and other technologies that I will find interesting
+                    Am open to work currently as Web Developer , Cloud
+                    Developer  and Mobile apps Developer. I am also open to learning new skills and technologies that will make me more
+                    hireable and other technologies that I find interesting
                     along the tech path.
                   </p>
                 </AnimationOnScroll>

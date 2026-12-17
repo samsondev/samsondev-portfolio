@@ -99,8 +99,8 @@ function Services({}: Props) {
                 App Apis.
               </p>
               <p className="service__para">
-                <HiOutlineArrowNarrowRight className="service__iconz" /> Still
-                Learn But Hireable.
+                <HiOutlineArrowNarrowRight className="service__iconz" /> 
+                destop Apps.
               </p>
             </div>
             <div className="service__button">

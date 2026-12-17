@@ -54,7 +54,7 @@ function Contact({}: Props) {
         <div className="contact__grid">
           <div className="contact__item">
             <ImMobile2 className="contact__icon" />
-            <h3 className="contact__detail">+2560791625639</h3>
+            <h3 className="contact__detail">+256791625639</h3>
             <p className="contact__lo">Monday - Friday from 7am - 5pm</p>
           </div>
           <div className="contact__item">

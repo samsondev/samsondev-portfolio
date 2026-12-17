@@ -21,7 +21,7 @@ function index() {
           <Route element={<Portfolio />} path="/portfolio">
             <Route element={<Port />} index />
             <Route element={<Port />} index path="projects" />
-            {/* <Route element={<You />} path="youtube" /> */}
+            <Route element={<You />} path="youtube" />
           </Route>
           <Route path="*" element={<NotFound />} />
         </Routes>

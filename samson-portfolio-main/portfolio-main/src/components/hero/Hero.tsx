@@ -11,7 +11,7 @@ function Hero() {
           <h1 className="hero__h1">Am a Developer</h1>
           <p className="hero__para">
             I do fullstack Web, Cloud Development with Proficience in
-            Javascript. I also have some learning experience in Mobile
+             Mobile apps and Desktop apps development. I also have a strong interest in Software
             development and Data Science / AI
           </p>
           <Button name="Learn More" to="/about"/>
